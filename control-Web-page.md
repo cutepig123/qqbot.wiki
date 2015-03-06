@@ -1,3 +1,9 @@
+# Objective
+
+1. auto login a web page and click some buttons
+
+2. web page ui test tool?
+
 #Node.js to login a web page
 Pros:
 
